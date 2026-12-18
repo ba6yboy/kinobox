@@ -1,5 +1,9 @@
 # KinoBox
 
+<p align="center">
+  <img src="PreviewKinoBox.png" alt="KinoBox Preview" width="100%">
+</p>
+
 Desktop-застосунок для Windows 11 для перегляду фільмів і серіалів з інтерфейсом у стилі TV-сервісів.
 Повністю керується з геймпада **DualSense** (або з клавіатури), без миші.
 
